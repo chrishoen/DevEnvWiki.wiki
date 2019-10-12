@@ -9,9 +9,6 @@ These are instructions on how to install visual studio and what options to selec
 
 ### Download and run the installer
 
-
-https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio?view=vs-2019#step-2---download-visual-studio
-
 https://visualstudio.microsoft.com/downloads/
 
 Click on "Free download" for Community. Run the installer.
