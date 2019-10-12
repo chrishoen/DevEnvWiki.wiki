@@ -8,6 +8,13 @@ This is my custom windows keyboard driver. I'm the only one who uses it, so you 
 
 ## Install instructions
 
+### Useful links
+
+https://mywindowshub.com/solved-the-value-is-protected-by-secure-boot-policy-and-cannot-be-modified-or-deleted/
+
+https://windowsreport.com/driver-signature-enforcement-windows-10/
+
+
 ### Enable unsigned device drivers
 
 From the desktop:
