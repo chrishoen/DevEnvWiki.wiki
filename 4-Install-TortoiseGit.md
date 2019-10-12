@@ -9,7 +9,7 @@ These are instructions on how to install tortoise git, and what options to selec
 
 ### Download and run the installer
 
-https://code.visualstudio.com/download
+https://www.drupal.org/node/1082382
 
-Click on "Windows". Run the installer and follow the defaults.
+Follow the defaults, but make sure that you select "open ssh" on step 3.
 
