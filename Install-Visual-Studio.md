@@ -7,7 +7,9 @@ These are instructions on how to install visual studio and what options to selec
 
 ## Install instructions
 
-### Enable unsigned device drivers
+### Download
+
+
 
 From the desktop:
    * Windows-X, Settings, Recovery, Restart Now
