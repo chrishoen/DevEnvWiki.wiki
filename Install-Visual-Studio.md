@@ -7,15 +7,14 @@ These are instructions on how to install visual studio and what options to selec
 
 ## Install instructions
 
-### Download
+### Download and install
 
 
 https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio?view=vs-2019#step-2---download-visual-studio
 
 https://visualstudio.microsoft.com/downloads/
 
-Click on "Free download" for Community
-Run the installer.
+Click on "Free download" for Community. Run the installer.
 
 ### Select Options on the left
    * .NET desktop development
