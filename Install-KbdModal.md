@@ -8,8 +8,18 @@ This is my custom windows keyboard driver. I'm the only one who uses it, so you 
 
 ## Install instructions
 
-From an administrator cmd prompt:
+From the desktop:
    * Windows-X, Settings, Recovery, Restart Now
+   * Bootup screen will come up, choose an option.
+   * Troubleshoot
+   * Advanced options
+   * UEFI Firmware settings
+   * Restart
+
+
+
+
+From an administrator cmd prompt:
    * bcdedit.exe /set nointegritychecks on
    * bcdedit.exe -set loadoptions DISABLE_INTEGRITY_CHECKS
    * bcdedit.exe -set TESTSIGNING ON
