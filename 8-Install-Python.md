@@ -13,3 +13,7 @@ https://problemsolvingwithpython.com/01-Orientation/01.03-Installing-Anaconda-on
 
 Install the latest and follow the defaults. Select Single User.
 
+### Setup mycalc
+
+Pin c:\MyPrograms\pycacl\mycalc to the taskbar
+
