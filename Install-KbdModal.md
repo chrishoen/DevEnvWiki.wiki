@@ -8,6 +8,8 @@ This is my custom windows keyboard driver. I'm the only one who uses it, so you 
 
 ## Install instructions
 
+### Enable unsigned device drivers
+
 From the desktop:
    * Windows-X, Settings, Recovery, Restart Now
    * Bootup screen will come up, choose an option.
@@ -23,6 +25,17 @@ From the desktop:
 
 
 
+From an administrator cmd prompt:
+   * bcdedit.exe /set nointegritychecks on
+   * bcdedit.exe -set loadoptions DISABLE_INTEGRITY_CHECKS
+   * bcdedit.exe -set TESTSIGNING ON
+
+
+### Install the driver
+
+From File Explorer:
+   * D:\MyLaptop\KbdModal\AAA_driver_KbdModal
+   * aaa_install.bat
 From an administrator cmd prompt:
    * bcdedit.exe /set nointegritychecks on
    * bcdedit.exe -set loadoptions DISABLE_INTEGRITY_CHECKS
