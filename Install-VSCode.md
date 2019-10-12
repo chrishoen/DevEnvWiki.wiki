@@ -9,19 +9,7 @@ These are instructions on how to install visual studio code, vscode, and what op
 
 ### Download and run the installer
 
-https://visualstudio.microsoft.com/downloads/
+https://code.visualstudio.com/download
 
-Click on "Free download" for Community. Run the installer.
+Click on "Windows". Run the installer and follow the defaults.
 
-### Select Options on the left
-   * .NET desktop development
-   * Desktop development with C++
-   * Linux Development with C++
-
-### Select Options on the right
-
-From the desktop:
-   * Desktop development with C++: select Windows 10SDK
-   * Linux Development with C++: select Embedded and Iot development tools
-
-### Click Install
