@@ -9,7 +9,7 @@ These are instructions on how to install Python, and what options to select.
 
 ### Download and run the installer
 
-https://www.python.org/downloads/release/python-374/
+https://problemsolvingwithpython.com/01-Orientation/01.03-Installing-Anaconda-on-Windows/
 
 Install the latest and follow the defaults
 
