@@ -24,4 +24,4 @@ From the desktop:
    * Desktop development with C++: select Windows 10SDK
    * Linux Development with C++: select Embedded and Iot development tools
 
-### Click Install, gonna take a while
+### Click Install
