@@ -10,18 +10,23 @@ These are instructions on how to install visual studio and what options to selec
 ### Download
 
 
+https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio?view=vs-2019#step-2---download-visual-studio
+
+
+https://visualstudio.microsoft.com/downloads/
+
+Click on "Free download" for Community
+Run the installer.
+
+###Select Options on the left
+   * .NET desktop development
+   * Desktop development with C++
+   * Linux Development with C++
+
+###Select Options on the right
 
 From the desktop:
-   * Windows-X, Settings, Recovery, Restart Now
-   * Bootup screen will come up, choose an option.
-   * Troubleshoot
-   * Advanced options
-   * UEFI Firmware settings
-   * Restart
-   * Security
-   * Secure Boot, Change configuration, select none
-   * reboot, the red unlock sign should show at top of screen
+   * Desktop development with C++: select Windows 10SDK
+   * Linux Development with C++: select Embedded and Iot development tools
 
-
-
-
+###Click Install
