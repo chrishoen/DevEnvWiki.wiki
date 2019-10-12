@@ -34,6 +34,6 @@ From an administrator cmd prompt:
 ### Install the driver
 
 From File Explorer:
-   * D:\MyLaptop\KbdModal\AAA_driver_KbdModal
+   * D:\MyLaptop\KbdModal\AAA_driver11
    * aaa_install.bat
 
