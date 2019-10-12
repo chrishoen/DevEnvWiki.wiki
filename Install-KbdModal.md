@@ -15,6 +15,10 @@ From the desktop:
    * Advanced options
    * UEFI Firmware settings
    * Restart
+   * Security
+   * Secure Boot, Change configuration, select none
+   * reboot, the red unlock sign should show at top of screen
+
 
 
 
