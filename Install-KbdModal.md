@@ -1,1 +1,1 @@
-This describes how to install the KbdModal keyboard driver.
+This describes how to install the KbdModal keyboard driver. KbdModal is only used by me, so you can ignore this page. I only include it for completeness.
