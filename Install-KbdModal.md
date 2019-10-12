@@ -36,7 +36,4 @@ From an administrator cmd prompt:
 From File Explorer:
    * D:\MyLaptop\KbdModal\AAA_driver_KbdModal
    * aaa_install.bat
-From an administrator cmd prompt:
-   * bcdedit.exe /set nointegritychecks on
-   * bcdedit.exe -set loadoptions DISABLE_INTEGRITY_CHECKS
-   * bcdedit.exe -set TESTSIGNING ON
+
