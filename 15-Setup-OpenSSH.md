@@ -10,14 +10,15 @@ Windows-X, Task Manager, Services, Open Services, Extended, OpenSSH Authentifica
 
 Properties, Manual
 
+Windows-X, Settings, Apps, Apps & features
+
+Optional features, Add a feature, OpenSSH Server
+
 Commmand prompt at C:\users\choen\.ssh
 
 ssh-agent
 ssh-add
 
-Windows-X, Settings, Apps, Apps & features
-
-Optional features, Add a feature, OpenSSH Server
 
 
 
