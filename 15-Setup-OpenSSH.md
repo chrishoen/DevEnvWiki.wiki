@@ -15,5 +15,11 @@ Commmand prompt at C:\users\choen\.ssh
 ssh-agent
 ssh-add
 
+Windows-X, Settings, Apps, Apps & features
+
+Optional features, Add a feature, OpenSSH Server
+
+
+
 
 
