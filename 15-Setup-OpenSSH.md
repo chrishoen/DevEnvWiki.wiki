@@ -16,7 +16,11 @@ Optional features, Add a feature, OpenSSH Server
 
 Restart windows
 
-Commmand prompt at C:\users\choen\.ssh
+## Keygen
+
+from c:\users\choen\.ssh
+
+ssh-keygen -t rsa
 
 ssh-agent
 ssh-add
