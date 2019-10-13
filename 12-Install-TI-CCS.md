@@ -13,6 +13,9 @@ http://software-dl.ti.com/ccs/esd/documents/ccs_downloads.html
 select On-demand Windows 64 bit-only
 
 Install in c:\ti/ccs
+custom installation
+Select Sitara AMx Processors
+
 
 
 
