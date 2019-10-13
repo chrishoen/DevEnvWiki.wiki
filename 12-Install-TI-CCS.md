@@ -15,6 +15,8 @@ select On-demand Windows 64 bit-only
 Install in c:\ti/ccs
 custom installation
 Select Sitara AMx Processors
+copy D:\MyLaptop2\pru to c:\ti
+
 
 
 
