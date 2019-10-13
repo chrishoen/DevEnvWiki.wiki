@@ -14,6 +14,8 @@ Windows-X, Settings, Apps, Apps & features
 
 Optional features, Add a feature, OpenSSH Server
 
+Restart windows
+
 Commmand prompt at C:\users\choen\.ssh
 
 ssh-agent
