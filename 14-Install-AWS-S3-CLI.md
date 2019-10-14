@@ -6,7 +6,7 @@ These are instructions on how to install aws s3 command line interface, and what
 
 ## Install instructions
 
-### Download and run the installer. Follow the defaults.
+Download and run the installer. Follow the defaults.
 
 https://docs.aws.amazon.com/cli/latest/userguide/install-windows.html#install-msi-on-windows
 
