@@ -1,4 +1,4 @@
-# Install ti code composer studio
+# Install atmel studio
 
 # 2019/10/11
 
@@ -8,12 +8,3 @@ These are instructions on how to install atmel studio, and what options to selec
 ## Install instructions
 
 ### Download and run the installer. Follow the defaults.
-
-https://www.microchip.com/mplab/avr-support/atmel-studio-7
-select On-demand Windows 64 bit-only
-
-Install in c:\ti/ccs
-custom installation
-Select Sitara AMx Processors
-copy D:\MyLaptop2\pru to c:\ti
-
