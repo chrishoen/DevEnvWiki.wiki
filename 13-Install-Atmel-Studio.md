@@ -5,6 +5,8 @@
 ## Description
 These are instructions on how to install atmel studio, and what options to select.
 
-## Install instructions
+## Download and install instructions
+
+https://www.microchip.com/mplab/avr-support/atmel-studio-7
 
 ### Download and run the installer. Follow the defaults.
